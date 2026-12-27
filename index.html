@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="ur"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sab Kuch Superstore — Sample</title><style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{overflow-x:hidden;line-height:1.55}img,svg{max-width:100%}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.rv{opacity:0;transform:translateY(34px);transition:.8s cubic-bezier(.2,.8,.2,1)}.rv.on{opacity:1;transform:none}
+.mq{overflow:hidden;white-space:nowrap}.mq div{display:inline-block;animation:mq 22s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+.waFloat{position:fixed;right:16px;bottom:16px;z-index:50;background:#25d366;color:#fff;font-weight:800;padding:14px 18px;border-radius:999px;animation:pulse 1.8s infinite}
+input,select,textarea{width:100%;padding:13px 14px;border-radius:12px;border:2px solid #0002;background:#fff;color:#111}
+label{font-weight:700;font-size:.9rem;display:block;margin:10px 0 5px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+
+body{font-family:Verdana,Geneva,sans-serif;background:#fffbeb;color:#292524}
+.rainbow{height:10px;background:linear-gradient(90deg,#ef4444,#f97316,#facc15,#22c55e,#06b6d4,#8b5cf6,#ec4899)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 5%;background:#fff;position:sticky;top:0;z-index:9;box-shadow:0 4px 20px #0001}
+.logo{font-size:1.45rem;font-weight:900}.logo span{color:#dc2626}.tag{background:#22c55e;color:#fff;padding:4px 11px;border-radius:999px;font-weight:800;font-size:.75rem}
+.hero{text-align:center;padding:52px 5% 26px;background:radial-gradient(500px 240px at 15% 20%,#fde68a,transparent),radial-gradient(500px 240px at 85% 20%,#fbcfe8,transparent)}
+h1{font-size:clamp(2.3rem,6vw,4.2rem)}h1 span{background:linear-gradient(90deg,#dc2626,#f97316,#16a34a,#2563eb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bubbles{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:26px 0}.bub{width:104px;height:104px;border-radius:50%;border:0;color:#fff;font-weight:900;font-size:.85rem;box-shadow:0 12px 24px #0003;transition:.25s}.bub:hover{transform:translateY(-6px) scale(1.05)}.bub.act{outline:4px solid #292524}
+.mq{background:#292524;color:#facc15;font-weight:900;padding:9px 0}
+section{padding:40px 5% 110px}h2{font-size:2rem;margin-bottom:18px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.prod{background:#fff;border-radius:22px;padding:18px;text-align:center;box-shadow:0 8px 24px #0001;border-bottom:6px solid #facc15;transition:.25s}.prod:hover{transform:translateY(-6px) rotate(-1deg)}
+.prod .ic{font-size:3.2rem}.price{font-weight:900;color:#16a34a;font-size:1.2rem}
+.qty{display:flex;justify-content:center;gap:10px;align-items:center;margin-top:10px}.qty button{width:40px;height:40px;border-radius:50%;border:0;background:#292524;color:#fff;font-size:1.2rem;font-weight:900}
+.cartbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;background:#292524;color:#fff;border-radius:20px;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:12px;box-shadow:0 18px 40px #0006}
+.cartbar b{color:#facc15;font-size:1.3rem}.cartbar a{background:#22c55e;color:#fff;padding:12px 18px;border-radius:999px;font-weight:900;white-space:nowrap}
+form{background:#fff;border-radius:26px;padding:26px;box-shadow:0 10px 30px #0001;max-width:720px;margin:auto}
+.slip{background:#fef9c3;border:2px dashed #ca8a04;border-radius:14px;padding:15px;white-space:pre-line;margin:14px 0}
+.btn{width:100%;background:#dc2626;color:#fff;border:0;padding:16px;border-radius:999px;font-weight:900;font-size:1.05rem}
+footer{text-align:center;padding:24px 5% 110px;color:#78716c}
+@media(max-width:600px){.bub{width:82px;height:82px}.waFloat{display:none}}
+</style></head><body><div class="rainbow"></div><nav><div class="logo">Sab Kuch <span>Superstore</span> 🛒</div><span class="tag">SAMPLE</span></nav>
+<header class="hero"><p style="font-weight:900;color:#dc2626">🌈 GHAR KA SARA SAAMAN — EK HI DUKAAN</p><h1>Sab kuch,<br><span>ek hi jagah!</span></h1><p style="margin-top:12px">Sample qeematein. Category chunein, cart banayein — total neeche live badalta rahega.</p>
+<div class="bubbles" id="bubbles"></div></header>
+<div class="mq"><div>🍚 CHAWAL ✦ 🥛 DOODH ✦ 🧼 SABUN ✦ 🍪 BISCUIT ✦ SAMPLE PRICES ✦ CASH / JAZZCASH / EASYPAISA ✦ 🍚 CHAWAL ✦ 🥛 DOODH ✦ 🧼 SABUN ✦ 🍪 BISCUIT ✦ SAMPLE PRICES&nbsp;</div></div>
+<section><h2 class="rv" id="shelfTitle">🛍️ Shelf</h2><div class="shelf" id="shelf"></div>
+<h2 class="rv" style="margin-top:48px;text-align:center">Order Form</h2>
+<form id="form" class="rv"><label>Naam</label><input id="name" required><label>Mobile</label><input id="mob" required placeholder="03xx xxxxxxx"><label>Address (delivery ke liye)</label><textarea id="addr" rows="2"></textarea><label>Payment</label><select id="pay"><option>Cash on Delivery</option><option>JazzCash</option><option>Easypaisa</option></select><div class="slip" id="slip"></div><button class="btn">WhatsApp par Order Bhejein</button></form></section>
+<div class="cartbar"><span>🛒 <span id="count">0</span> items<br><b id="total">Rs 0</b></span><a href="#form">Order Karein →</a></div>
+<footer>Sab Kuch Superstore — Sample website.</footer><a class="waFloat" href="https://wa.me/923058545286" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+// ===== CLIENT SETTINGS / CONFIG — sirf yahan se badlein =====
+const CONFIG={business:"Sab Kuch Superstore",whatsapp:"923058545286",sample:true};
+const fmt=n=>"Rs "+Number(n).toLocaleString("en-PK");
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("on")),{threshold:.12});$$(".rv").forEach(el=>io.observe(el));
+$$("[data-tilt]").forEach(el=>{el.addEventListener("pointermove",e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(800px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-4px)`});el.addEventListener("pointerleave",()=>el.style.transform="")});
+function sendWA(lines){window.open("https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(lines.join("\n")),"_blank")}
+
+const CATS=[["all","🌈 Sab","#292524"],["grocery","🍚 Grocery","#f97316"],["dairy","🥛 Dairy","#06b6d4"],["ghar","🧼 Ghar","#8b5cf6"],["snacks","🍪 Snacks","#ec4899"]];
+const ITEMS=[["Basmati Chawal 5kg","grocery",1850,"🍚"],["Atta 10kg","grocery",1650,"🌾"],["Cheeni 1kg","grocery",175,"🍬"],["Doodh 1L","dairy",220,"🥛"],["Dahi 500g","dairy",160,"🍶"],["Makhan 200g","dairy",420,"🧈"],["Sabun (3 pack)","ghar",270,"🧼"],["Surf 1kg","ghar",540,"🫧"],["Bartan Liquid","ghar",320,"🍽️"],["Biscuit Family Pack","snacks",280,"🍪"],["Chips Bara Pack","snacks",150,"🥔"],["Cold Drink 1.5L","snacks",190,"🥤"]];
+let cart={},cat="all";
+$("#bubbles").innerHTML=CATS.map((c,i)=>`<button class="bub ${i==0?'act':''}" style="background:${c[2]}" data-c="${c[0]}">${c[1]}</button>`).join("");
+function render(){$("#shelf").innerHTML=ITEMS.filter(i=>cat=="all"||i[1]==cat).map(i=>`<article class="prod"><div class="ic">${i[3]}</div><h3>${i[0]}</h3><p class="price">${fmt(i[2])}</p><small>Sample</small><div class="qty"><button onclick="chg('${i[0]}',-1)">−</button><b>${cart[i[0]]||0}</b><button onclick="chg('${i[0]}',1)">+</button></div></article>`).join("")}
+render();
+$("#bubbles").onclick=e=>{let c=e.target.dataset.c;if(!c)return;cat=c;$$(".bub").forEach(b=>b.classList.toggle("act",b.dataset.c==c));render()};
+function chg(n,d){cart[n]=Math.max(0,(cart[n]||0)+d);if(!cart[n])delete cart[n];render();draw()}
+function draw(){let tot=0,cnt=0;Object.entries(cart).forEach(([n,q])=>{tot+=ITEMS.find(i=>i[0]==n)[2]*q;cnt+=q});$("#total").textContent=fmt(tot);$("#count").textContent=cnt;$("#slip").textContent=`🧾 SAMPLE SLIP\n${CONFIG.business}\nItems: ${cnt}\nTotal: ${fmt(tot)}\nPayment: ${$("#pay").value}`;return tot}
+["pay"].forEach(id=>$("#"+id).addEventListener("input",draw));draw();
+$("#form").onsubmit=e=>{e.preventDefault();if(!Object.keys(cart).length)return alert("Pehle cart mein saaman dalein");let lines=[CONFIG.business+" — Order (Sample)","Naam: "+$("#name").value,"Mobile: "+$("#mob").value,"Address: "+($("#addr").value||"-")];Object.entries(cart).forEach(([n,q])=>lines.push(`• ${n} × ${q} = ${fmt(ITEMS.find(i=>i[0]==n)[2]*q)}`));lines.push("Total: "+fmt(draw()),"Payment: "+$("#pay").value);sendWA(lines)};
+
+</script></body></html>
